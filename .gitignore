@@ -1,0 +1,19 @@
+# Compiled Java classes and binaries
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# STS / Eclipse environment metadata
+.metadata/
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# OS cache and system logging
+*.log
+.DS_Store
+Thumbs.db
